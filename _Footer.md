@@ -1,0 +1,1 @@
+[Auto Load Next Post](http://www.sebastiendumont.com/plugins/auto-load-next-post/) created by [Sebastien Dumont](http://www.sebastiendumont.com) | [Community Support](https://wordpress.org/support/plugin/auto-load-next-post)
