@@ -16,10 +16,7 @@ Each variable is selected either by an ID or class.
  * An ID would be a hash '#' followed by the name of the variable.
  * A Class would be a dot '.' followed by the name of the variable.
 
-**Restrict Post Types** - This enables you to select the post types you wish to apply auto loading content as you scroll down the page.
-* Default Setting: post
-
-**Content Container** - This is the main content wrapper, not the whole site wrapper or the side bar wrapper. Just the content wrapper. The container to which the main content goes in.
+**Content Container** - This is the main content wrapper, not the whole site wrapper or the sidebar wrapper. Just the content wrapper. The container to which the main content goes in.
 * Default Setting: .site-main
 
 **Post Title Selector** - This is the title of the post.
@@ -37,5 +34,5 @@ Each variable is selected either by an ID or class.
 **Update Google Analytics** - This enables you to track the posts that are loaded as the user scrolls down the page.
 * Default Setting: Unchecked
 
-**Remova all data on uninstall?** -- If enabled will delete all of this plugin settings.
+**Remove all data on uninstall?** -- If enabled will delete all of this plugin settings.
 * Default Setting: Unchecked
