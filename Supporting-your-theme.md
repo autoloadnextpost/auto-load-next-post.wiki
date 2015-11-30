@@ -6,7 +6,9 @@ You will be given a notification explaining that you need to declare support for
 
 Simply add this line to your **functions.php** file.
 
-`add_theme_support('auto-load-next-post');`
+```php
+add_theme_support('auto-load-next-post');
+```
 
 This will remove the admin notification and tell the plugin that your theme is ready.
 
