@@ -1,1 +1,1 @@
-[Auto Load Next Post](https://autoloadnextpost.com) created by [Sébastien Dumont](https://sebastiendumont.com) | [Community Support](https://wordpress.org/support/plugin/auto-load-next-post)
+[Auto Load Next Post](https://autoloadnextpost.com/?utm_source=github&utm_medium=link&utm_campaign=wiki) created by [Sébastien Dumont](https://sebastiendumont.com/?utm_source=github&utm_medium=link&utm_campaign=wiki) | [Community Support](https://wordpress.org/support/plugin/auto-load-next-post)
