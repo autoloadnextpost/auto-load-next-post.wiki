@@ -1,12 +1,18 @@
 Installing "Auto Load Next Post" can be done either by searching for "Auto Load Next Post" via the "Plugins > Add New" screen in your WordPress dashboard, or by using the following steps:
 
-1. Download the plugin via WordPress.org or from this GitHub repository.
+1. [Download the plugin](https://downloads.wordpress.org/plugin/auto-load-next-post.zip) via WordPress.org or from this [GitHub repository](https://github.com/seb86/Auto-Load-Next-Post/archive/master.zip).
 2. Upload the ZIP file through the 'Plugins > Add New > Upload' screen in your WordPress dashboard.
 3. Activate the plugin through the 'Plugins' menu in WordPress.
-4. Go to the plugin settings page 'Settings > Auto Load Next Post'.
-5. Enter each of the containers specified in the theme you are using and press "Save".
 
-![](https://raw.githubusercontent.com/seb86/Auto-Load-Next-Post/master/screenshot-1.png)
+Once activated, you may be prompted to declare support for the plugin within your theme functions.php file. See [how to support your theme](https://github.com/seb86/Auto-Load-Next-Post/wiki/Supporting-your-theme).
+
+After that has been done check the status of your site when viewing a single post. If you see another post loading at the end of the initial post then your theme has a post navigation on a single post which is required in order to identify the next post to load. This is good news and the first step in making sure the plugin works.
+
+If you do have a post navigation but nothing is happening, that is when you need to match the selectors in the plugin settings with your theme selectors.
+
+To do this, go to the plugin settings page under 'Settings > Auto Load Next Post'. There you will see the selectors that are required in order to read your theme. Enter each of the containers specified to your theme and press "Save".
+
+![General Plugin Settings](https://raw.githubusercontent.com/seb86/Auto-Load-Next-Post/master/screenshot-1.png)
 
 ### The Settings
 
@@ -36,3 +42,5 @@ Each variable is selected either by an ID or class.
 
 **Remove all data on uninstall?** -- If enabled will delete all of this plugin settings.
 * Default Setting: Unchecked
+
+If after doing all that and you only see the post navigation repeated over and over again then you will need to create your own template file to load the content according to the theme structure. This means that the theme was most likely not using WordPress theme code standards and requires customizing to pull in the content for that theme. See [how to customize your own template](#).
