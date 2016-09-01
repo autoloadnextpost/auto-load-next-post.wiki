@@ -10,4 +10,6 @@ Your browser also retains the history of the posts that were viewed on the blog 
 ## First Time Users
 If you are a developer then following the documentation should be easy to understand how to setup the plugin. By default when the plugin is activated, the settings are ready to be used with WordPress's core theme Twenty Fifteen which is also standard for most WordPress themes hosted on WordPress.org
 
-[Proceed to setting up the plugin ->](https://github.com/seb86/Auto-Load-Next-Post/wiki/Setting-up-the-plugin)
+[I'm a developer. Proceed to setting up the plugin.](https://github.com/seb86/Auto-Load-Next-Post/wiki/Setting-up-the-plugin)
+
+[I'm just a user. I need support.](https://sebastiendumont.com/product/direct-support-auto-load-next-post/?utm_source=github&utm_medium=link&utm_campaign=wiki)
