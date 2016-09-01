@@ -10,8 +10,15 @@ After that has been done check the status of your site when viewing a single pos
 
 If you do have a post navigation but nothing is happening, that is when you need to match the selectors in the plugin settings with your theme selectors.
 
-To do this, go to the plugin settings page under 'Settings > Auto Load Next Post'. There you will see the selectors that are required in order to read your theme. Enter each of the containers specified to your theme and press "Save".
+To do this, go to the plugin settings page under '**Settings > Auto Load Next Post**'. There you will see the selectors that are required in order to read your theme. Enter each of the containers specified to your theme and press "**Save Changes**".
 
+If after doing all that and you only see the post navigation repeated over and over again then you will need to create your own template file to load the content according to the theme structure. This means that the theme was most likely not using WordPress theme code standards and requires customizing to pull in the content for that theme. See [how to customize your own template](https://github.com/seb86/Auto-Load-Next-Post/wiki/Supporting-your-theme#how-to-customize-your-own-template).
+
+This completes the setup of the plugin. Now your site should be loading post after post as you scroll down.
+
+Enjoy. :smile: 
+
+## Settings Page
 ![General Plugin Settings](https://raw.githubusercontent.com/seb86/Auto-Load-Next-Post/master/screenshot-1.png)
 
 ### The Settings
@@ -42,5 +49,3 @@ Each variable is selected either by an ID or class.
 
 **Remove all data on uninstall?** -- If enabled will delete all of this plugin settings.
 * Default Setting: Unchecked
-
-If after doing all that and you only see the post navigation repeated over and over again then you will need to create your own template file to load the content according to the theme structure. This means that the theme was most likely not using WordPress theme code standards and requires customizing to pull in the content for that theme. See [how to customize your own template](https://github.com/seb86/Auto-Load-Next-Post/wiki/Supporting-your-theme#how-to-customize-your-own-template).
