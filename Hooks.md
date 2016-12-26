@@ -55,4 +55,12 @@ add_action( 'alnp_load_after_content_type_video', 'your_function_name' );
 
 So whenever a post that is formatted for video, after the content it will display whatever you want it to display.
 
+### No More Posts
+
+Once there are no more posts to load you can use this action hook.
+
+```php
+add_action('alnp_no_more_posts', 'your_function_name');
+```
+
 I have also prepared a [plugin](https://github.com/seb86/Auto-Load-Next-Post-Hooks-Example) that shows you an example of adding content using the hooks.
