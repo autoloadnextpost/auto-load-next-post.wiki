@@ -25,3 +25,16 @@ __Theme Directory:__
 When making the modifications to your template file, make sure it follows how your theme loads the content for a single post. Works the same for child-themes too.
 
 Here is an example adding support for the theme [Make](https://github.com/seb86/Auto-Load-Next-Post-Make-Support). This works also with Make Pro.
+
+## Post Navigation
+This plays an important part for Auto Load Next Post in order for it to work.
+
+If the theme does not have one on a single post then you need to add a post navigation. Follow the [Next and Previous Links](https://codex.wordpress.org/Next_and_Previous_Links) guide and your theme will be one step closer to being ready for Auto Load Next Post.
+
+If your theme does have a post navigation then you should be fine, but depending on where you have placed your code, you may find a secondary post navigation appearing after each post that has loaded. It would look just like a link.
+
+To remove it, all you have to do is remove an action hook.
+
+```php
+remove_action('alnp_load_after_content', 'auto_load_next_post_navigation', 1, 10);
+```
