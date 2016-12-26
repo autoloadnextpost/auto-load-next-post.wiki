@@ -1,6 +1,6 @@
 Installing "Auto Load Next Post" can be done either by searching for "Auto Load Next Post" via the "Plugins > Add New" screen in your WordPress dashboard, or by using the following steps:
 
-1. [Download the plugin](https://downloads.wordpress.org/plugin/auto-load-next-post.zip) via WordPress.org or from this [GitHub repository](https://github.com/seb86/Auto-Load-Next-Post/archive/master.zip).
+1. [Download the plugin](https://downloads.wordpress.org/plugin/auto-load-next-post.zip) via WordPress.org.
 2. Upload the ZIP file through the 'Plugins > Add New > Upload' screen in your WordPress dashboard.
 3. Activate the plugin through the 'Plugins' menu in WordPress.
 
@@ -12,7 +12,9 @@ If you do have a post navigation but nothing is happening, that is when you need
 
 To do this, go to the plugin settings page under '**Settings > Auto Load Next Post**'. There you will see the selectors that are required in order to read your theme. Enter each of the containers specified to your theme and press "**Save Changes**".
 
-If after doing all that and you only see the post navigation repeated over and over again then you will need to create your own template file to load the content according to the theme structure. This means that the theme was most likely not using WordPress theme code standards and requires customizing to pull in the content for that theme. See [how to customize your own template](https://github.com/seb86/Auto-Load-Next-Post/wiki/Supporting-your-theme#how-to-customize-your-own-template).
+If after doing all that and you only see the post navigation repeated over and over again then you will need to create your own template file to load the content according to the theme structure.
+
+This means that the theme was most likely not using WordPress theme code standards and requires customizing to pull in the content for that theme. See [how to customize your own template](https://github.com/seb86/Auto-Load-Next-Post/wiki/Supporting-your-theme#how-to-customize-your-own-template).
 
 This completes the setup of the plugin. Now your site should be loading post after post as you scroll down.
 
