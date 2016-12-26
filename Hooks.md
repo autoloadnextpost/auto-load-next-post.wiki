@@ -57,7 +57,7 @@ So whenever a post that is formatted for video, after the content it will displa
 
 ### No More Posts
 
-Once there are no more posts to load you can use this action hook.
+Available since **v1.4.8** - Once there are no more posts to load you can use this action hook.
 
 ```php
 add_action('alnp_no_more_posts', 'your_function_name');
