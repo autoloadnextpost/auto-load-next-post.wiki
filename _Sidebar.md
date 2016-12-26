@@ -5,6 +5,6 @@
 
 ### Links
 * [Community Support](https://wordpress.org/support/plugin/auto-load-next-post)
-* [Direct Support](https://sebastiendumont.com/product/direct-support-auto-load-next-post/)
+* [Setup Support](https://autoloadnextpost.com/product/setup-support/)
 * [Sign up for Premium Newsletter](http://eepurl.com/bvLz2H)
 * [Contribute to Project](https://github.com/seb86/Auto-Load-Next-Post/blob/master/CONTRIBUTING.md)
