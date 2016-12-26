@@ -22,4 +22,6 @@ __Theme Directory:__
 
 `your-theme/auto-load-next-post/content-partial.php`
 
-When making the modifications to your template file, make sure it follows how your theme loads the content for a single post. Here is an example adding support for the theme [Make](https://github.com/seb86/Auto-Load-Next-Post-Make-Support). This works also with Make Pro.
+When making the modifications to your template file, make sure it follows how your theme loads the content for a single post. Works the same for child-themes too.
+
+Here is an example adding support for the theme [Make](https://github.com/seb86/Auto-Load-Next-Post-Make-Support). This works also with Make Pro.
