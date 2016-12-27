@@ -24,7 +24,17 @@ __Theme Directory:__
 
 When making the modifications to your template file, make sure it follows how your theme loads the content for a single post. Works the same for child-themes too.
 
-Here is an example adding support for the theme [Make](https://github.com/seb86/Auto-Load-Next-Post-Make-Support). This works also with Make Pro.
+To further support your theme there is [a filter](https://github.com/seb86/Auto-Load-Next-Post/blob/master/template/content-partial.php#L8) in the `content-partial.php` file that you can set the location of your templates.
+
+#### Example
+This is an example to support the theme Twenty Seventeen. **DONT NEED TO DO THAT FOR THIS THEME AS IT IS ALREADY DONE!**
+
+```php
+function my_template_location() {
+  return 'template-parts/post/';
+}
+add_filter('alnp_template_location', 'my_template_location');
+```
 
 ## Post Navigation
 This plays an important part for Auto Load Next Post in order for it to work.
