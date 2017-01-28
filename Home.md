@@ -1,8 +1,10 @@
 # Documentation
 
+Welcome to the documentation for Auto Load Next Post. Here you will find a guide on how to setup the plugin, how to make it work for your theme, action hooks and snippets for you to use.
+
 ## First Time Users
-If you are a developer then following the documentation should be easy to understand how to setup the plugin. When the plugin was activated, the standard theme selectors a WordPress theme normally uses were set. If you are experiencing any problems, it is most likeley that at least one of these selectors need to be changed.
+If you are a developer then you can use the plugin to your advantage with some of it's hidden features.
 
-[I'm a developer. Proceed to setting up the plugin.](https://github.com/seb86/Auto-Load-Next-Post/wiki/Setting-up-the-plugin)
+If you are a user then following the documentation should be easy to understand how to setup the plugin.
 
-[I'm just a user. I need support.](https://autoloadnextpost.com/product/setup-support/?utm_source=github&utm_medium=link&utm_campaign=wiki)
+Should after reading the documentation you still require help setting up the plugin with your theme of choice, we provide [setup support](https://autoloadnextpost.com/product/setup-support/?utm_source=github&utm_medium=link&utm_campaign=wiki).
