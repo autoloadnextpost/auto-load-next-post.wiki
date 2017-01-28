@@ -1,6 +1,6 @@
-As of version **1.4.1** of the plugin, I have added hooks to the default template file that can be used for anything.
+# Action Hooks
 
-## Action Hooks
+As of version **1.4.1** of Auto Load Next Post, action hooks have been added to the default template file that can be used for anything.
 
 ### The Loop
 
@@ -24,7 +24,7 @@ Use this to display content before the content.
 add_action( 'alnp_load_before_content', 'your_function_name' );
 ```
 
-Use this to display content before the content. This one is specific to the post format of the loading post.
+Similar to the one above only this one is specific to the post format of the loaded post.
 
 ```php
 add_action( 'alnp_load_before_content_type_' . $post_format, 'your_function_name' );
@@ -36,7 +36,7 @@ Use this to display content after the content.
 add_action( 'alnp_load_after_content', 'your_function_name' );
 ```
 
-Use this to display content after the content. This one is specific to the post format of the loading post.
+Similar to the one above only this one is specific to the post format of the loaded post.
 
 ```php
 add_action( 'alnp_load_after_content_type_' . $post_format, 'your_function_name' );
@@ -63,4 +63,4 @@ Available since **v1.4.8** - Once there are no more posts to load you can use th
 add_action('alnp_no_more_posts', 'your_function_name');
 ```
 
-I have also prepared a [plugin](https://github.com/seb86/Auto-Load-Next-Post-Hooks-Example) that shows you an example of adding content using the hooks.
+You can try the [action hooks example plugin](https://github.com/seb86/Auto-Load-Next-Post-Hooks-Example) to show you an example of the action hooks in action. Each hook will load depending on your content. Action hooks that load before are in white. Action hooks that load after are in black.
