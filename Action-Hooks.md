@@ -1,5 +1,3 @@
-# Action Hooks
-
 As of version **1.4.1** of Auto Load Next Post, action hooks have been added to the default template file that can be used for anything.
 
 ### The Loop
