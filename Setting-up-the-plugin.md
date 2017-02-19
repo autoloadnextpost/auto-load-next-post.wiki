@@ -1,31 +1,26 @@
-Installing "Auto Load Next Post" can be done either by searching for "Auto Load Next Post" via the "Plugins > Add New" screen in your WordPress dashboard, or by using the following steps:
+If your WordPress theme follows the code standards, is clean and has a post navigation on single posts then you already have the requirements needed to setup the plugin.
 
-1. [Download the plugin](https://downloads.wordpress.org/plugin/auto-load-next-post.zip) via WordPress.org.
-2. Upload the ZIP file through the 'Plugins > Add New > Upload' screen in your WordPress dashboard.
-3. Activate the plugin through the 'Plugins' menu in WordPress.
+### Finding the Theme Selectors
 
-Once activated, you may be prompted to declare support for the plugin within your theme functions.php file. See [how to support your theme](https://github.com/seb86/Auto-Load-Next-Post/wiki/Supporting-your-theme).
+> You will need some basic HTML and CSS knowledge to do this. If you don't know any, we do provide a [setup service](https://autoloadnextpost.com/product/setup-support/).
 
-After that has been done check the status of your site when viewing a single post. If you see another post loading at the end of the initial post then your theme has a post navigation on a single post which is required in order to identify the next post to load. This is good news and the first step in making sure the plugin works.
+All you need to do is view any single post and open the browsers developer tools **(F12)** to find the theme selectors required and enter them into the plugin settings page **Settings > Auto Load Next Post**.
 
-If you do have a post navigation but nothing is happening, that is when you need to match the selectors in the plugin settings with your theme selectors.
+Enter each of the containers specified to your theme and press "Save Changes".
 
-To do this, go to the plugin settings page under '**Settings > Auto Load Next Post**'. There you will see the selectors that are required in order to read your theme. Enter each of the containers specified to your theme and press "**Save Changes**".
+You may find that the default settings that are already set match with your theme meaning you are already one step closer to increasing your page views.
 
-If after doing all that and you only see the post navigation repeated over and over again then you will need to create your own template file to load the content according to the theme structure.
+### Loading Content
 
-This means that the theme was most likely not using WordPress theme code standards and requires customizing to pull in the content for that theme. See [how to customize your own template](https://github.com/seb86/Auto-Load-Next-Post/wiki/Supporting-your-theme#how-to-customize-your-own-template).
+The next step is to check that posts load one by one as you reach the bottom of a post. If true then you are ready.
 
-This completes the setup of the plugin. Now your site should be loading post after post as you scroll down.
+If you only see post titles loading one after the other then you may need to either filter the [template location](https://github.com/seb86/Auto-Load-Next-Post/wiki/Supporting-your-theme#example) to load the themes single post content template or customize your own [Auto Load Next Post template file](https://github.com/seb86/Auto-Load-Next-Post/wiki/Supporting-your-theme#how-to-customize-your-own-template).
 
-Enjoy. :smile: 
+## The Settings Page
 
-## Settings Page
 ![General Plugin Settings](https://raw.githubusercontent.com/seb86/Auto-Load-Next-Post/master/screenshot-1.png)
 
 ### The Settings
-
-If the theme you are using is written well and follows WordPress Standards then you will most likely not need to change the default settings but I would check none the less.
 
 Each variable is selected either by an ID or class.
  * An ID would be a hash '#' followed by the name of the variable.
