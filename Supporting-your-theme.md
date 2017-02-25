@@ -41,9 +41,23 @@ This plays an important part for Auto Load Next Post in order for it to work.
 
 If the theme does not have one on a single post then you need to add a post navigation. Follow the [Next and Previous Links](https://codex.wordpress.org/Next_and_Previous_Links) guide and your theme will be one step closer to being ready for Auto Load Next Post.
 
-If your theme does have a post navigation then you should be fine, but depending on where you have placed your code, you may find a secondary post navigation appearing after each post that has loaded. It would look just like a link.
+If your theme does have a post navigation then you should be fine.
 
-To remove it, all you have to do is remove an action hook.
+### I'm seeing two post navigations.
+
+This can depending on theme your using but if you are developing a theme yourself then it would be because of where you placed the post navigation for a single post. Auto Load Next Post also places a compaitible post navgation for you and would look just like a link.
+
+To remove it, all you have to do is use the remove action below to remove the post navigation hook.
+
+### Only one post loads after the inital post, why?
+
+This is because your post navigation selector does not match. You may have set the post navigation selector for your theme correctly but the template is not loading the themes post navigation but instead the compaitible post navigation is loading.
+
+You will need to make the post navigation match from your theme so Auto Load Next Post regonises it.
+
+First you will need to remove the compatible post navigation and then hook in your themes post navigation in place.
+
+### Remove Compatible Post Navigation
 
 ```php
 remove_action('alnp_load_after_content', 'auto_load_next_post_navigation', 1, 10);
