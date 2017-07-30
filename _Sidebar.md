@@ -5,6 +5,7 @@
 * [JavaScript Triggers](https://github.com/seb86/Auto-Load-Next-Post/wiki/JavaScript-Triggers)
 
 ### Links
+* [Code Snippets](https://github.com/AutoLoadNextPost/alnp-code-snippet-library)
 * [Community Support](https://wordpress.org/support/plugin/auto-load-next-post)
 * [Setup Support](https://autoloadnextpost.com/product/setup-support/)
 * [Sign up for Premium Newsletter](http://eepurl.com/bvLz2H)
