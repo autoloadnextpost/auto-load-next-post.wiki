@@ -1,6 +1,6 @@
 Using the JavaScript snippet below you can track page views with your own analytics.
 
-````JavaScript
+```JavaScript
 jQuery('body').on( 'alnp-post-changed', function( e, post_title, post_url, post_id ) {
 	/**
 	 * e.g. Tracking with Google Analytics.
