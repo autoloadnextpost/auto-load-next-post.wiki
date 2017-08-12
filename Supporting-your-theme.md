@@ -1,14 +1,19 @@
+## Declare Support for Auto Load Next Post
+
 If you have installed the plugin for the first time then you may have seen this notification explaining that you need to declare support for the plugin in order for it to fully work.
 
 ![Declare Theme Support](https://github.com/seb86/Auto-Load-Next-Post/blob/master/screenshot-2.png)
 
-The first step in supporting your theme is to declare support for the plugin simply by adding this line to your **functions.php** file.
+The first step in supporting Auto Load Next Post is to declare support simply by adding this to your **functions.php** file.
 
 ```php
-add_theme_support('auto-load-next-post');
+function alnp_support() {
+  add_theme_support('auto-load-next-post');
+}
+add_action( 'after_setup_theme', 'alnp_support' );
 ```
 
-Once you have done that then you are ready to proceed in completing setting up the plugin if any further actions are required.
+Once you have done that then you are ready to proceed completing the setup (if any further actions are required).
 
 ## How to customize your own template.
 
@@ -24,10 +29,12 @@ __Theme Directory:__
 
 When making the modifications to your template file, make sure it follows how your theme loads the content for a single post. Works the same for child-themes too.
 
-To further support your theme there is [a filter](https://github.com/seb86/Auto-Load-Next-Post/blob/master/template/content-partial.php#L8) in the `content-partial.php` file that you can set the location of your templates.
+#### Set Location of Templates
+To further support your theme you can filter the location of your templates. This is only needed to allow Auto Load Next Post find where the template for a content file is located if not in the parent directory of the theme. So only use the filter if you need to.
 
-#### Example
-This is an example to support the theme Twenty Seventeen. **DONT NEED TO DO THAT FOR THIS THEME AS IT IS ALREADY DONE!**
+Here is an example on how to filter the location for the theme Twenty Seventeen.
+
+> Note: You don't need to do this for Twenty Seventeen as it is already supported in the core of the plugin.
 
 ```php
 function my_template_location() {
@@ -35,6 +42,8 @@ function my_template_location() {
 }
 add_filter('alnp_template_location', 'my_template_location');
 ```
+
+You only need to enter the folder location within the theme you are supporting nothing more.
 
 ## Post Navigation
 This plays an important part for Auto Load Next Post in order for it to work.
@@ -45,7 +54,7 @@ If your theme does have a post navigation then you should be fine.
 
 ### I'm seeing two post navigations.
 
-This can depending on theme your using but if you are developing a theme yourself then it would be because of where you placed the post navigation for a single post. Auto Load Next Post also places a compaitible post navgation for you and would look just like a link.
+This can depend on theme your using but if you are developing a theme yourself then it would be because of where you placed the post navigation for a single post. Auto Load Next Post also places a compatible post navigation for you and would look just like a link.
 
 To remove it, all you have to do is use the remove action below to remove the post navigation hook.
 
