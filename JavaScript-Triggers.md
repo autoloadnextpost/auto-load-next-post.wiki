@@ -1,5 +1,7 @@
 As of version 1.4.8 the JavaScript of Auto Load Next Post has triggers that can be used.
 
+> You will need some basic JS knowledge to do this.
+
 ## When viewing another post.
 This is triggered when the viewer is reading another post.
 
