@@ -13,7 +13,7 @@ function alnp_support() {
 add_action( 'after_setup_theme', 'alnp_support' );
 ```
 
-Once you have done that then you are ready to proceed completing the setup (if any further actions are required).
+Once you have done that then you are ready to proceed to complete the setup (if any further actions are required).
 
 ## How to customize your own template.
 
@@ -48,9 +48,11 @@ You only need to enter the folder location within the theme you are supporting n
 ## Post Navigation
 This plays an important part for Auto Load Next Post in order for it to work.
 
-If the theme does not have one on a single post then you need to add a post navigation. Follow the [Next and Previous Links](https://codex.wordpress.org/Next_and_Previous_Links) guide and your theme will be one step closer to being ready for Auto Load Next Post.
+If the theme does not have one in a single post then you need to add a post navigation. Follow the [Next and Previous Links](https://codex.wordpress.org/Next_and_Previous_Links) guide and your theme will be one step closer to being ready for Auto Load Next Post.
 
-If your theme does have a post navigation then you should be fine.
+If your theme does have a post navigation and you have everything setup but Auto Load Next Post is still unable to load a post then it may be because the post navigation is missing an attribute assigned to the previous post link.
+
+See [code snippet](https://github.com/AutoLoadNextPost/alnp-code-snippet-library/blob/master/snippets/alnp-add-post-navigation-rel.js) to apply the missing attribute.
 
 ### I'm seeing two post navigations.
 
@@ -58,13 +60,13 @@ This can depend on theme your using but if you are developing a theme yourself t
 
 To remove it, all you have to do is use the remove action below to remove the post navigation hook.
 
-### Only one post loads after the inital post, why?
+### Only one post loads after the initial post, why?
 
-This is because your post navigation selector does not match. You may have set the post navigation selector for your theme correctly but the template is not loading the themes post navigation but instead the compaitible post navigation is loading.
+This is because your post navigation selector does not match. You may have set the post navigation selector for your theme correctly but the template is not loading the themes post navigation but instead, the compatible post navigation is loading.
 
-You will need to make the post navigation match from your theme so Auto Load Next Post regonises it.
+You will need to make the post navigation match from your theme so Auto Load Next Post recognizes it.
 
-First you will need to remove the compatible post navigation and then hook in your themes post navigation in place.
+First, you will need to remove the compatible post navigation and then hook in your themes post navigation in place.
 
 ### Remove Compatible Post Navigation
 
