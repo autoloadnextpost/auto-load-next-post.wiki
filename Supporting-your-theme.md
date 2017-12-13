@@ -17,24 +17,26 @@ Once you have done that then you are ready to proceed to complete the setup (if 
 
 ## How to customize your own template.
 
-Should you need or wish to make a modification to your **content-partial.php** file. Simply copy the file from the **templates** folder in the plugin directory and paste it in your theme directory under a new folder called **auto-load-next-post**. The plugin will then load the **content-partial.php** file from your theme.
+While this may not be necessary for your theme, overriding the template allows you to personalize it to your needs.
+
+Simply copy the file **templates/content-partial.php** in the plugin directory and paste it in your theme directory under a new folder called **auto-load-next-post/content-partial.php**. Auto Load Next Post will then load the template from your theme instead.
 
 __Plugin Directory:__
 
-`auto-load-next-post/template/content-partial.php`
+`/wp-content/plugins/auto-load-next-post/template/content-partial.php`
 
 __Theme Directory:__
 
-`your-theme/auto-load-next-post/content-partial.php`
+`/wp-content/themes/your-theme/auto-load-next-post/content-partial.php`
 
-When making the modifications to your template file, make sure it follows how your theme loads the content for a single post. Works the same for child-themes too.
+When making the modifications to your template file, make sure it follows how your theme loads the content for a single post.
+
+> Works the same for child-themes too.
 
 #### Set Location of Templates
 To further support your theme you can filter the location of your templates. This is only needed to allow Auto Load Next Post find where the template for a content file is located if not in the parent directory of the theme. So only use the filter if you need to.
 
-Here is an example on how to filter the location for the theme Twenty Seventeen.
-
-> Note: You don't need to do this for Twenty Seventeen as it is already supported in the core of the plugin.
+Here is an example of how to filter the location.
 
 ```php
 function my_template_location() {
@@ -48,17 +50,17 @@ You only need to enter the folder location within the theme you are supporting n
 ## Post Navigation
 This plays an important part for Auto Load Next Post in order for it to work.
 
-If the theme does not have one in a single post then you need to add a post navigation. Follow the [Next and Previous Links](https://codex.wordpress.org/Next_and_Previous_Links) guide and your theme will be one step closer to being ready for Auto Load Next Post.
+If the theme does not have a post navigation on a single post at the end of the article then you need to add a post navigation to the single post. Follow the [Next and Previous Links](https://codex.wordpress.org/Next_and_Previous_Links) guide and your theme will be one step closer to being ready for Auto Load Next Post.
 
 If your theme does have a post navigation and you have everything setup but Auto Load Next Post is still unable to load a post then it may be because the post navigation is missing an attribute assigned to the previous post link.
 
-See [code snippet](https://github.com/AutoLoadNextPost/alnp-code-snippet-library/blob/master/snippets/alnp-add-post-navigation-rel.js) to apply the missing attribute.
+One way to apply the missing attribute is via JavaScript. See [code snippet](https://github.com/AutoLoadNextPost/alnp-code-snippet-library/blob/master/snippets/alnp-add-post-navigation-rel.js).
 
 ### I'm seeing two post navigations.
 
 This can depend on theme your using but if you are developing a theme yourself then it would be because of where you placed the post navigation for a single post. Auto Load Next Post also places a compatible post navigation for you and would look just like a link.
 
-To remove it, all you have to do is use the remove action below to remove the post navigation hook.
+To remove it, all you have to do is use the remove action hook below.
 
 ### Only one post loads after the initial post, why?
 
