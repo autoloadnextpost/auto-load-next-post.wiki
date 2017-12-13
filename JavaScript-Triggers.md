@@ -25,9 +25,11 @@ Can be used to manipulate the post data. This is triggered before the post is ap
 jQuery('body').trigger( 'alnp-post-data', [ post ] );
 ```
 
-## Once a post has loaded.
-Can be used to do anything once a post has loaded. For example set the variable "stop_reading" to "true" to stop further posts from loading after X amount of posts have loaded.
+## After a post has loaded.
+Can be used to do anything once a post has loaded.
 
 ```javascript
 jQuery('body').trigger( 'alnp-post-loaded', [ post_title.text(), post_url, post_ID, post_count ] );
 ```
+
+[An example of using this trigger](https://github.com/AutoLoadNextPost/alnp-code-snippet-library/blob/master/snippets/alnp-post-limit.js) would be to limit the amount of posts per session and prevent further posts from loading once the ```post_count``` has reached it's total.
